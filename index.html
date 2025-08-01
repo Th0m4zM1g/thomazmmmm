@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criptografia Matemática</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔐 Criptografia com Matemática</h1>
+      <p>A criptografia de palavras é um método para embaralhar texto, tornando-o ilegível para quem não tem a chave secreta. Um algoritmo usa essa chave para transformar a mensagem original (texto plano) em um código (texto cifrado). O destinatário, com a mesma chave, reverte o processo para ler a mensagem. Essa tecnologia é a base da segurança em coisas como mensagens de WhatsApp e navegação na internet (sites com https).Explore como a matemática protege dados digitais. Este exemplo usa inversão de texto e deslocamento de letras para criptografar mensagens.</p>
+    </header>
+
+    <main>
+      <section class="crypto-box">
+        <h2>🧠 Criptografe sua mensagem</h2>
+        <input type="text" id="inputText" placeholder="Digite sua mensagem..." />
+        <button onclick="criptografar()">Criptografar</button>
+        <div id="resultado"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Site criado por <strong>Thomaz MB Faria</strong> 🧑‍💻</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
